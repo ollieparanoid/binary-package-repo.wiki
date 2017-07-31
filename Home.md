@@ -55,7 +55,10 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
 This is a problem, especially with an increasing amount of packages. This binary repository concept was not designed with many packages in mind, so hopefully we can resolve this by upstreaming our custom packages to Alpine Linux quickly, where it makes sense. Otherwise we need to further discuss this (use another build machine?).
 
 ### The process isn't automated yet, lots of manual steps involved.
-It should be possible to solve this.
+It should be possible to resolve this.
 
-### Android kernels are not reproducible yet.
-It should be possible to solve this.
+### Android kernels are not reproducible yet (in the way we build them!)
+It should be possible to resolve this.
+
+### GitHub's traffic limitations
+Not sure if this affects us - if it does, it might be enough to use [git-lfs](https://git-lfs.github.com/) (ideally with a custom backend server).
