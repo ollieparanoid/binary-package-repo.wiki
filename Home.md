@@ -61,4 +61,4 @@ It should be possible to resolve this.
 It should be possible to resolve this.
 
 ### GitHub's traffic limitations
-Not sure if this affects us - if it does, it might be enough to use [git-lfs](https://git-lfs.github.com/) (ideally with a custom backend server).
+Not sure if this affects us - if it does, it might be enough to use [git-lfs](https://git-lfs.github.com/) (ideally with a self-hosted backend server).
