@@ -23,7 +23,7 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
   * dedicated physical machine
   * [dedicated GitHub account](https://github.com/pmbuilder/)
 * pmreleaser
-  * [dedicated GitHub account]](https://github.com/pmreleaser/)
+  * [dedicated GitHub account](https://github.com/pmreleaser/)
   * *Account has been "flagged", so it can't be accessed by the public currently. We're working on this. Using it to push commits still works.*
 
 ### Repositories
@@ -40,7 +40,7 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
   * push that commit to the staging repo *currently: manual step!*
   * (here the next package building can begin for parallelization)
 * Travis CI:
-  * start the Travis CI job *currently: manual step*
+  * start the [Travis CI job](https://github.com/postmarketOS/binary-package-repo/blob/master/.travis/verify_release_package.sh) *currently: manual step*
   * challenge the staging package (**3. build**)
   * copy the staging package created by pmbuilder to the verified repository
   * challenge the package index
