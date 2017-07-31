@@ -22,8 +22,8 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
   * dedicate PGP key
   * dedicated physical machine
   * [dedicated GitHub account](https://github.com/pmbuilder/)
-* [pmreleaser](https://github.com/pmreleaser/)
-  * Dedicated GitHub account
+* pmreleaser
+  * [dedicated GitHub account]](https://github.com/pmreleaser/)
   * *Account has been "flagged", so it can't be accessed by the public currently. We're working on this. Using it to push commits still works.*
 
 ### Repositories
