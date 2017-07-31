@@ -9,3 +9,9 @@ Read more at [reproducible-builds.org](https://reproducible-builds.org) about th
 The way Debian and other repositories are implementing reproducible builds, is by producing 100% reproducible binary package files (`.deb` in Debian) whenever the same source code with the same binary dependencies gets compiled. This would be a nice to have for Alpine Linux (the distribution postmarketOS is based on), but doing that isn't feasible *right now*.
 
 As alternative to creating a fully-reproducible package, we define *lazy reproducible builds* for which **only the binaries inside the packages need to be reproducible**.
+
+## Challenging packages
+[pmbootstrap](https://github.com/postmarketOS/pmbootstrap) is the *chroot/build/flash tool to develop and install postmarketOS*. Among other features, it can
+* build packages
+* challenge packages (rebuild packages and compare them, to find out whether they are *lazy reproducible*)
+* challenge package indexes (test if the contained package list matches the contents of the package directory. Reproducibility is *not* tested!)
