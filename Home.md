@@ -18,8 +18,13 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
 
 ### Involved parties
 * Travis CI
-* [pmbuilder](https://github.com/pmbuilder/) - dedicated physical machine with a dedicated GitHub account
+* pmbuilder
+  * dedicate PGP key
+  * dedicated physical machine
+  * [dedicated GitHub account](https://github.com/pmbuilder/)
+  * [repo build script wrapping pmbootstrap](https://github.com/pmbuilder/pmbuilder)
 * [pmreleaser](https://github.com/pmreleaser/)
+  * Dedicated GitHub account
   * *Account has been "flagged", so it can't be accessed by the public currently. We're working on this. Using it to push commits still works.*
 
 ### Workflow for releasing one package
