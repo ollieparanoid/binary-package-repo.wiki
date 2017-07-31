@@ -33,21 +33,29 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
 ### Workflow for releasing one package
 * pmbuilder: runs the [repo build script](https://github.com/pmbuilder/pmbuilder)
   * picks out the first package, that isn't up-to-date in the staging repository
-  * builds that package, signing it with pmbuilder's key (1. build) *currently: test key*
-  * challenges that package (2. build)
+  * builds that package, signing it with pmbuilder's key (**1. build**) *currently: test key*
+  * challenges that package (**2. build**)
   * challenges the package index
   * commits the package to the staging repo
   * push that commit to the staging repo *currently: manual step!*
   * (here the next package building can begin for parallelization)
 * Travis CI:
   * start the Travis CI job *currently: manual step*
-  * challenge the staging package (3. build)
+  * challenge the staging package (**3. build**)
   * copy the staging package created by pmbuilder to the verified repository
   * challenge the package index
   * commit and push the package as pmreleaser user
 
 
 
-### Problems, that need to be worked out
-* Building on pmbuilder takes very long (e.g. `gcc-armhf` for all build and verify steps takes 33 min.)
-* The process isn't automated yet, lots of manual steps involved
+### Possible problems
+### Building on pmbuilder takes very long
+> `gcc-armhf` for all build and verify steps took 33 min.
+
+This is a problem, especially with an increasing amount of packages. This binary repository concept was not designed with many packages in mind, so hopefully we can resolve this by upstreaming our custom packages to Alpine Linux quickly, where it makes sense. Otherwise we need to further discuss this (use another build machine?).
+
+### The process isn't automated yet, lots of manual steps involved.
+It should be possible to solve this.
+
+### Android kernels are not reproducible yet.
+It should be possible to solve this.
