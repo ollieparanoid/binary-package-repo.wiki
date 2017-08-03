@@ -24,7 +24,6 @@ As alternative to creating a fully-reproducible package, we define *lazy reprodu
   * [dedicated GitHub account](https://github.com/pmbuilder/)
 * pmreleaser
   * [dedicated GitHub account](https://github.com/pmreleaser/)
-  * *Account has been "flagged", so it can't be accessed by the public currently. We're working on this. Using it to push commits still works.*
 
 ### Repositories
 * [staging](https://github.com/pmbuilder/pmOS-binary-packages-staging) *unverified!*
