@@ -1,3 +1,6 @@
+All of the content below is outdated, see: https://github.com/postmarketOS/pmbootstrap/issues/871
+---
+
 This is postmarketOS binary package repository. We try to provide a bit more security than a standard binary packages repository by verifying each package in continuous integration before actually releasing it. Here is some theory on how this works.
 
 ### Reproducible builds
